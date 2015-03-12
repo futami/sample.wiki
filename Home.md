@@ -59,6 +59,7 @@ Controller
 	}
 ```
 
+```cshtml
 View
 
 	@{
@@ -99,3 +100,4 @@ View
 	        }
 	    </div>
 	</div>
+```
