@@ -1,3 +1,55 @@
+Controller
+```csharp
+TimeSpan ts = DateTime.Now - start;
+return PartialView("_Upload", ts);
+```
+
+- 全体ビュー
+```html
+@{
+    ViewBag.Title = "Upload";
+}
+<h2>Upload</h2>
+@using (Html.BeginForm("Upload", "Measurements", FormMethod.Post, new { enctype = "multipart/form-data", autocomplete = "off" }))
+{
+    @Html.AntiForgeryToken()
+    <input type="file" id="file_input" name="postedFile" style="display: none;">
+    <div style="width:40%;float:left;margin-right:10px;" class="input-group">
+        <span class="input-group-btn">
+            <button class="btn btn-default" type="button" onclick="$('#file_input').click();">
+                <i class="glyphicon glyphicon-folder-open"></i>
+            </button>
+        </span>
+        <input id="dummy_file" type="text" class="form-control" placeholder="select file..." disabled>
+    </div>
+    <input type="submit" name="csv_up" class="btn btn-primary" value="upload">
+}
+@Html.Partial("_Upload", new TimeSpan(0))
+@section Scripts {
+    <script type="text/javascript">
+    $(function(){
+        $('#file_input').change(function() {
+            $('#dummy_file').val($(this).val());
+        });
+    });
+    </script>
+}
+```
+
+- 部分ビュー
+_Upload.cshtml
+```html
+@model TimeSpan
+@if (Model.TotalSeconds > 0)
+{
+    <hr />
+    <div>
+        Processing time: @Model.ToString(@"mm\:ss")
+    </div>
+}
+```
+
+
 ### asp.net mvc - Ajax.BeginForm OnFailure invoked when ModelState is InValid - Stack Overflow
 http://stackoverflow.com/questions/12599090/ajax-beginform-onfailure-invoked-when-modelstate-is-invalid
 
