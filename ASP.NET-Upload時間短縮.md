@@ -111,22 +111,8 @@ public ActionResult Upload(HttpPostedFileWrapper postedFile)
     //return RedirectToAction("UploadResult");
 }
 ```
-- 部分ビュー画面
-
-_Upload.cshtml
-```html
-@model TimeSpan
-@if (Model.TotalSeconds > 0)
-{
-    <hr />
-    <div>
-        Processing time: @Model.ToString(@"mm\:ss")
-    </div>
-}
-```
 
 - アップロードファイルサイズ拡大
-
 Web.config
 ```xml
 <system.web>
