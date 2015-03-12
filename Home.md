@@ -6,10 +6,11 @@ http://okazuki.hatenablog.com/entry/2013/12/02/125321
 
 Controller
 '''csharp
-	using System.Collections.Generic;
-	using System.Linq;
-	using System.Web;
-	using System.Web.Mvc;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.Mvc;
+'''
 
 	namespace WebApplication1.Controllers
 	{
@@ -58,7 +59,7 @@ Controller
 	        public int Age { get; set; }
 	    }
 	}
-'''
+
 
 View
 
