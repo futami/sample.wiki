@@ -1,7 +1,7 @@
-## MSDN マガジン: ASP.NET WebGrid - ASP.NET MVC で WebGrid を最大限に活用する
+### MSDN マガジン: ASP.NET WebGrid - ASP.NET MVC で WebGrid を最大限に活用する
 https://msdn.microsoft.com/ja-jp/magazine/hh288075.aspx
 
-### WebGridの使用例
+#### WebGridの使用例
 - WebGrid作成時に、columnNamesを指定するとその順番で列が並ぶ（無指定だとアルファベット順）
 
 ```html
@@ -52,10 +52,11 @@ https://msdn.microsoft.com/ja-jp/magazine/hh288075.aspx
 </div>
 ```
 
-### HTMLページ内の一部をAjaxで更新する
+#### HTMLページ内の一部をAjaxで更新する
+
 - ViewのHTML内で部分更新する箇所に<div id>を指定する
 - WebGrid作成時に、ajaxUpdateContainerIdにIDを指定する
-- jqueryをincludeする
+- jqueryをincludeする 
 
 ```html
 <script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
@@ -76,10 +77,10 @@ https://msdn.microsoft.com/ja-jp/magazine/hh288075.aspx
 </div>
 ```
 
-## MSDN マガジン: データ ポイント - Entity Framework と ASP.NET MVC 3 によるサーバー側でのページ切り替え
+### MSDN マガジン: データ ポイント - Entity Framework と ASP.NET MVC 3 によるサーバー側でのページ切り替え
 https://msdn.microsoft.com/ja-jp/magazine/gg650669.aspx
 
-### サーバ側でページ処理する
+#### サーバ側でページ処理する
 - LINQのSkip()やTake()を使ってページを取り出す
 - 事前にOrderBy()でソートしておく必要がある
 - ViewBagで任意のパラメータをControllerからViewに渡せる。（全レコード数を渡しておくとページ処理に便利）
@@ -121,7 +122,7 @@ public ActionResult Index(int? page)
 }
 ```
 
-ASP.NET MVC WebGrid のページング(2)
+#### ASP.NET MVC WebGrid のページング(2)
 http://itkaeru.blogspot.jp/2012/10/aspnet-mvc-razor-webgrid-2.html
 
 - WebGridのコンストラクタで、sourceにnullを指定する。rowsPerPageに1ページあたりの行数を指定する。
