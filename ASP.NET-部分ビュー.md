@@ -2,10 +2,20 @@
 #### とあるSEの奮闘記 [ASP.NET MVC3] AJAXを使用した部分更新
 http://happyskiing.blog89.fc2.com/blog-entry-9.html
 
+***
+
 #### MVC5でAjax.BeginFormが使えなくてハマった件（恥ずかしい話） - なか日記
 http://nakaji.hatenablog.com/entry/2014/04/06/014151
 
 - 新規ASP.NETプロジェクトの、デフォルトのjQueryのバージョンは1.10
+
+***
+
+#### ASP.NET MVCで認証、テスト、フィルタ機能、AJAXを活用しよう （1/6）：CodeZine
+http://codezine.jp/article/detail/4256
+
+
+***
 
 
 Controller
