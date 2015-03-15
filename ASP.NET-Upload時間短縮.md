@@ -1,4 +1,58 @@
+SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog
+http://www.moonmile.net/blog/archives/2234
 
+```csharp
+public DataTable MakeDataTable()
+{
+    DataTable dt = new DataTable();
+    dt.Columns.Add(new DataColumn("id", typeof(int)));
+    dt.Columns.Add(new DataColumn("val", typeof(string)));
+    string s = toMD5(DateTime.Now.ToString());
+    for (int i = 0; i < _max; i++)
+    {
+        DataRow row = dt.NewRow();
+        dt.Rows.Add(row);
+        row["id"] = i;
+        row["val"] = s;
+        s = toMD5(s);
+    }
+    return dt;
+}
+public void setup()
+{
+    SqlConnection cn = new SqlConnection(CNSTR);
+    SqlCommand cmd = new  SqlCommand("truncate table bulk0", cn);
+    cn.Open();
+    cmd.ExecuteNonQuery();
+    cn.Close();
+}
+public void TestNormal()
+{
+    DataTable dt = _dt;
+
+    SqlConnection cn = new SqlConnection(CNSTR);
+    SqlBulkCopy bc = new SqlBulkCopy(cn);
+    bc.DestinationTableName = "bulk0";
+    cn.Open();
+    bc.WriteToServer(dt);
+    cn.Close();
+}
+```
+
+Måns Tånneryd: Speeding up inserts using Linq-To-Sql - Part 1
+http://blog.tanneryd.com/2011/11/speeding-up-inserts-using-linq-to-sql.html
+
+c# - How to do a Bulk Insert -- Linq to Entities - Stack Overflow
+http://stackoverflow.com/questions/1609153/how-to-do-a-bulk-insert-linq-to-entities
+
+RonnieOverbyGrabBag/BulkInserter.cs at master · ronnieoverby/RonnieOverbyGrabBag · GitHub
+https://github.com/ronnieoverby/RonnieOverbyGrabBag/blob/master/BulkInserter.cs
+
+c# - bulk insert with linq-to-sql - Stack Overflow
+http://stackoverflow.com/questions/9220901/bulk-insert-with-linq-to-sql
+
+Using SQL bulk copy with your LINQ-to-SQL datacontext - CodeProject
+http://www.codeproject.com/Tips/297582/Using-bulk-insert-with-your-linq-to-sql-datacontex
 
 
 - Dictionaryを使ってMeasurementID有無を確認
