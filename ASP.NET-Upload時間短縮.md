@@ -42,6 +42,36 @@ public void TestNormal()
 Måns Tånneryd: Speeding up inserts using Linq-To-Sql - Part 1
 http://blog.tanneryd.com/2011/11/speeding-up-inserts-using-linq-to-sql.html
 
+```csharp
+public void BulkInsertAll(IEnumerable entities, String destinationTbl)
+{
+	entities = entities.ToArray();
+	Type t = typeof(T);
+	var properties = t.GetProperties(BindingFlags.DeclaredOnly | BindingFlags.Instance | BindingFlags.Public).Where(EventTypeFilter).ToArray();
+	var table = new DataTable();
+	foreach ( var property in properties )
+	{
+		...
+		table.Columns.Add(new DataColumn(property.Name, propertyType));
+	}
+	foreach ( var entity in entities )
+	{
+		var row = properties.Select(property => GetPropertyValue(property.GetValue(entity, null))).ToArray();
+		table.Rows.Add(row);
+	}
+	var sqlconn = new SqlConnection(_connString);
+	sqlconn.Open();
+	var bulkCopy = new SqlBulkCopy(sqlconn) { DestinationTableName = destinationTbl };
+	foreach ( var col in properties )
+	{
+		bulkCopy.ColumnMappings.Add(col.Name, col.Name);
+	}
+	// bulkCopy.BatchSize = 200;
+	bulkCopy.WriteToServer(table);
+	sqlconn.Close();
+}
+```
+
 c# - How to do a Bulk Insert -- Linq to Entities - Stack Overflow
 http://stackoverflow.com/questions/1609153/how-to-do-a-bulk-insert-linq-to-entities
 
