@@ -1,6 +1,9 @@
 SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog
 http://www.moonmile.net/blog/archives/2234
 
+- DataTableにデータを格納する
+- SqlConnectionでコネクションを作成、SqlBulkCopyを作って、DataTableを一気に書き込む
+
 ```csharp
 public DataTable MakeDataTable()
 {
@@ -41,6 +44,8 @@ public void TestNormal()
 
 Måns Tånneryd: Speeding up inserts using Linq-To-Sql - Part 1
 http://blog.tanneryd.com/2011/11/speeding-up-inserts-using-linq-to-sql.html
+
+- DataTableとSQLデータベースのマッピングには、SqlBulkCopy.ColumnMappingsが使える
 
 ```csharp
 public void BulkInsertAll(IEnumerable entities, String destinationTbl)
