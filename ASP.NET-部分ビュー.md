@@ -1,3 +1,13 @@
+
+#### とあるSEの奮闘記 [ASP.NET MVC3] AJAXを使用した部分更新
+http://happyskiing.blog89.fc2.com/blog-entry-9.html
+
+#### MVC5でAjax.BeginFormが使えなくてハマった件（恥ずかしい話） - なか日記
+http://nakaji.hatenablog.com/entry/2014/04/06/014151
+
+- 新規ASP.NETプロジェクトの、デフォルトのjQueryのバージョンは1.10
+
+
 Controller
 ```csharp
 TimeSpan ts = DateTime.Now - start;
