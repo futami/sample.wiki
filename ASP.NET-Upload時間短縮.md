@@ -1,4 +1,4 @@
-SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog
+SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog  
 http://www.moonmile.net/blog/archives/2234
 
 - DataTableにデータを格納する
@@ -42,7 +42,7 @@ public void TestNormal()
 }
 ```
 
-Måns Tånneryd: Speeding up inserts using Linq-To-Sql - Part 1
+Måns Tånneryd: Speeding up inserts using Linq-To-Sql - Part 1  
 http://blog.tanneryd.com/2011/11/speeding-up-inserts-using-linq-to-sql.html
 
 - DataTableとSQLデータベースのマッピングには、SqlBulkCopy.ColumnMappingsが使える
@@ -77,16 +77,19 @@ public void BulkInsertAll(IEnumerable entities, String destinationTbl)
 }
 ```
 
-c# - How to do a Bulk Insert -- Linq to Entities - Stack Overflow
+基本　CSVファイルをDataTableに読み込んで表示する  
+http://www.oborodukiyo.info/Forms/VS2008/F-ReadCSVToDataTable.aspx
+
+c# - How to do a Bulk Insert -- Linq to Entities - Stack Overflow  
 http://stackoverflow.com/questions/1609153/how-to-do-a-bulk-insert-linq-to-entities
 
-RonnieOverbyGrabBag/BulkInserter.cs at master · ronnieoverby/RonnieOverbyGrabBag · GitHub
+RonnieOverbyGrabBag/BulkInserter.cs at master · ronnieoverby/RonnieOverbyGrabBag · GitHub  
 https://github.com/ronnieoverby/RonnieOverbyGrabBag/blob/master/BulkInserter.cs
 
-c# - bulk insert with linq-to-sql - Stack Overflow
+c# - bulk insert with linq-to-sql - Stack Overflow  
 http://stackoverflow.com/questions/9220901/bulk-insert-with-linq-to-sql
 
-Using SQL bulk copy with your LINQ-to-SQL datacontext - CodeProject
+Using SQL bulk copy with your LINQ-to-SQL datacontext - CodeProject  
 http://www.codeproject.com/Tips/297582/Using-bulk-insert-with-your-linq-to-sql-datacontex
 
 
