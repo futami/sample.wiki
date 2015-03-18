@@ -1,3 +1,13 @@
+#### Upload処理時間
+毎回DB操作  
+303kB 02:24
+
+#### Upload2処理時間
+DataTableを使った更新  
+303kB 00:08  
+4969kB 00:20  
+
+
 SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog  
 http://www.moonmile.net/blog/archives/2234
 
