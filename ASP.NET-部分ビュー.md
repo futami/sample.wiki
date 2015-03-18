@@ -20,6 +20,8 @@ http://codezine.jp/article/detail/4256
 
 Controller
 ```csharp
+DateTime start = DateTime.Now;
+...
 TimeSpan ts = DateTime.Now - start;
 return PartialView("_Upload", ts);
 ```
