@@ -22,7 +22,7 @@ public ActionResult PagedIndex(int page = 1)
 sourceはnull指定しておく
 rowsPerPage： ページあたりの行数を指定する  
 ajaxUpdateContainerId: Ajaxで更新する対象のidを指定する  
-- その後、WebGridにModelをBindする
+- その後、WebGridにModelをBindする  
 Bind時に指定する項目
 sourceにModelを指定する  
 autoSortAndPage: Controller側で処理するのでfalse  
