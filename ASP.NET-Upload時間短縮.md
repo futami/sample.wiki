@@ -4,12 +4,12 @@
 - DataColumnと、SqlBulkCopyの、列の割り当てはColumnMappingsで、列ごとに割り当てる
 - DataTable内にnullがあるとエラーが出ることがある
 
-
-- Upload処理時間  
+#### 処理時間計測
+- Upload  
 毎回DB操作  
 303kB 02:24
 
-- Upload2処理時間  
+- Upload2  
 DataTableを使った更新  
 303kB 00:08  
 4969kB 00:20  
