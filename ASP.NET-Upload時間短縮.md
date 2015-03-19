@@ -1,3 +1,10 @@
+#### コメント
+- 一旦、DataTableに格納する
+- 最後にSqlBulkCopyでDBへ書き出す
+- DataColumnと、SqlBulkCopyの、列の割り当てはColumnMappingsで、列ごとに割り当てる
+- DataTable内にnullがあるとエラーが出ることがある
+
+
 - Upload処理時間  
 毎回DB操作  
 303kB 02:24
