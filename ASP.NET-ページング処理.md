@@ -1,3 +1,39 @@
+### まとめ
+#### Controller
+- pagesizeとtotalsizeはViewBagで渡す
+- 渡すデータはソートする必要あり（OrderBy）
+- ページ処理のため部分的に取り出すためSkip()とTake()を使う
+
+```csharp
+const int pageSize = 20;
+var records = db.Records.Include(r => r.Measurement);
+ViewBag.totalSize = records.Count();
+ViewBag.pageSize = pageSize;
+records = records.OrderBy(r => r.LaneNumber).Skip((page - 1) * pageSize).Take(pageSize);
+return View(records.ToList());
+```
+
+#### Model
+- 表示はWebGridを使う  
+コンストラクタで指定する項目  
+sourceはnull指定しておく
+rowsPerPage： ページあたりの行数を指定する  
+ajaxUpdateContainerId: Ajaxで更新する対象のidを指定する  
+- その後、WebGridにModelをBindする
+Bind時に指定する項目
+sourceにModelを指定する  
+autoSortAndPage: Controller側で処理するのでfalse  
+rowCount: レコード総数を指定する。この数に応じてWebGridが自動的にページリンクを生成する  
+columnNames: Modelのフィールド名を列挙する  
+- GetHtmlでTableフォーマットを生成する  
+tableStyle: CSSのclass指定  
+columns: 列ごとの書式指定  
+grid.Column()  
+1st: 列に表示するフィールド名  
+2nd: 列のタイトル名  
+canSort: Controller側で処理するのでfalseにしておくとリンクを生成しない  
+
+
 ### MSDN マガジン: ASP.NET WebGrid - ASP.NET MVC で WebGrid を最大限に活用する
 https://msdn.microsoft.com/ja-jp/magazine/hh288075.aspx
 
@@ -54,7 +90,7 @@ https://msdn.microsoft.com/ja-jp/magazine/hh288075.aspx
 
 #### HTMLページ内の一部をAjaxで更新する
 
-- ViewのHTML内で部分更新する箇所に<div id>を指定する
+- ViewのHTML内で部分更新する箇所にdiv idを指定する
 - WebGrid作成時に、ajaxUpdateContainerIdにIDを指定する
 - jqueryをincludeする 
 
