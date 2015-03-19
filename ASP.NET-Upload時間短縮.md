@@ -1,4 +1,4 @@
-#### コメント
+#### まとめ
 - 一旦、DataTableに格納する
 - 最後にSqlBulkCopyでDBへ書き出す
 - DataColumnと、SqlBulkCopyの、列の割り当てはColumnMappingsで、列ごとに割り当てる
@@ -15,7 +15,7 @@ DataTableを使った更新
 4969kB 00:20  
 
 
-SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog  
+#### SqlBulkCopy のスピードは 20 倍ぐらい早い | Moonmile Solutions Blog  
 http://www.moonmile.net/blog/archives/2234
 
 - DataTableにデータを格納する
