@@ -5,12 +5,15 @@
 - ページ処理のため部分的に取り出すためSkip()とTake()を使う
 
 ```csharp
-const int pageSize = 20;
-var records = db.Records.Include(r => r.Measurement);
-ViewBag.totalSize = records.Count();
-ViewBag.pageSize = pageSize;
-records = records.OrderBy(r => r.LaneNumber).Skip((page - 1) * pageSize).Take(pageSize);
-return View(records.ToList());
+public ActionResult PagedIndex(int page = 1)
+{
+	const int pageSize = 20;
+	var records = db.Records.Include(r => r.Measurement);
+	ViewBag.totalSize = records.Count();
+	ViewBag.pageSize = pageSize;
+	records = records.OrderBy(r => r.LaneNumber).Skip((page - 1) * pageSize).Take(pageSize);
+	return View(records.ToList());
+}
 ```
 
 #### Model
