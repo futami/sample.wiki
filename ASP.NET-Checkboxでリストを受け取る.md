@@ -1,5 +1,5 @@
 
-Controllerで複数のcheckboxの状態を個々のチェック状態のBooleanではなく、チェックされているものだけの配列を引数で受け取りたい  
+#### Controllerで複数のcheckboxの状態を個々のチェック状態のBooleanではなく、チェックされているものだけの配列を引数で受け取りたい  
 http://blog.nal-6295.biz/archives/3313  
 
 フォームの複数回答可などのcheckboxはnameを同じにして、Controller側でstring[] sushiなど配列として名前解決された状態で受け取るのが便利  
@@ -35,7 +35,7 @@ public ActionResult Result(string[] sushi)
 }
 ```
 
-Linq で IN句 を表現する ( ソフトウェア ) - プログラム の個人的なメモ  
+#### Linq で IN句 を表現する ( ソフトウェア ) - プログラム の個人的なメモ  
 http://blogs.yahoo.co.jp/dk521123/30276314.html  
 
 ```csharp
@@ -46,7 +46,7 @@ var 【結果】 = 【対象のリスト】.Where(x => new[] {【IN句の条件�
 // var 【結果】 = 【対象のリスト】.Where(x => 【IN句の条件リスト（変数）】.Contains(【対象の項目】));
 ```
 
-c# - Linq query using list or array of ids - Stack Overflow  
+#### c# - Linq query using list or array of ids - Stack Overflow  
 http://stackoverflow.com/questions/15178598/linq-query-using-list-or-array-of-ids  
 
 ```csharp
@@ -59,7 +59,7 @@ var query = from id in validIds
             select item;
 ```
 
-c# - LINQ query to query a list with array members - Stack Overflow  
+#### c# - LINQ query to query a list with array members - Stack Overflow  
 http://stackoverflow.com/questions/4260897/linq-query-to-query-a-list-with-array-members?rq=1  
 
 ```csharp
@@ -71,7 +71,7 @@ private List<string> GetSearchResult(List<string> SourceList,
 }
 ```
 
-c# 4.0 - LINQ 'join' expects an equals but I would like to use 'contains' - Stack Overflow  
+#### c# 4.0 - LINQ 'join' expects an equals but I would like to use 'contains' - Stack Overflow  
 http://stackoverflow.com/questions/7520955/linq-join-expects-an-equals-but-i-would-like-to-use-contains  
 
 ```csharp
@@ -81,13 +81,13 @@ var results = from w in words
               select new { w, l.Score };
 ```
 
-.Net Joining collections, For Each VS Contains VS Join VS Intersect | Rene's .Net Blog  
+#### .Net Joining collections, For Each VS Contains VS Join VS Intersect | Rene's .Net Blog  
 http://blog.reneorban.com/2012/01/joining-collections-in-linq-contains-vs.html  
 
-Linq入門記-09 (クエリキーワード, クエリ構文, 結合, join, 内部結合, inner join, equals, cross join)  
+#### Linq入門記-09 (クエリキーワード, クエリ構文, 結合, join, 内部結合, inner join, equals, cross join)  
 http://devlights.hatenablog.com/entry/20091218/p1  
 
-【C#/LINQ】Joinメソッドを使って内部結合を行う | ザワプロ！  
+#### 【C#/LINQ】Joinメソッドを使って内部結合を行う | ザワプロ！  
 http://zawapro.com/?p=1368  
 
 
