@@ -5,48 +5,48 @@ http://blog.nal-6295.biz/archives/3313
 Linq で IN句 を表現する ( ソフトウェア ) - プログラム の個人的なメモ  
 http://blogs.yahoo.co.jp/dk521123/30276314.html  
 
-`csharp
+```csharp
 var 【結果】 = 【対象のリスト】.Where(x => new[] {【IN句の条件リスト】}.Contains(【対象の項目】));
 
 // 以下のように、分けても書ける（この方が分かりやすいかも）
 // var 【IN句の条件リスト（変数）】 = new[] {【IN句の条件リスト】};
 // var 【結果】 = 【対象のリスト】.Where(x => 【IN句の条件リスト（変数）】.Contains(【対象の項目】));
-`
+```
 
 c# - Linq query using list or array of ids - Stack Overflow  
 http://stackoverflow.com/questions/15178598/linq-query-using-list-or-array-of-ids  
 
-`csharp
+```csharp
 var query = items.Where(item => validIds.Contains(item.Id));
-`
+```
 
-`csharp
+```csharp
 var query = from id in validIds
             join item in items on id equals item.Id
             select item;
-`
+```
 
 c# - LINQ query to query a list with array members - Stack Overflow  
 http://stackoverflow.com/questions/4260897/linq-query-to-query-a-list-with-array-members?rq=1  
 
-`csharp
+```csharp
 private List<string> GetSearchResult(List<string> SourceList,
     string name, string[] items)
 {
      return SourceList.Where(entry => entry.name == name 
          && items.Contains(entry.id))
 }
-`
+```
 
 c# 4.0 - LINQ 'join' expects an equals but I would like to use 'contains' - Stack Overflow  
 http://stackoverflow.com/questions/7520955/linq-join-expects-an-equals-but-i-would-like-to-use-contains  
 
-`csharp
+```csharp
 var results = from w in words
               from l in letterScores
               where l.Any(w => w.Contains(l.Letter))
               select new { w, l.Score };
-`
+```
 
 .Net Joining collections, For Each VS Contains VS Join VS Intersect | Rene's .Net Blog  
 http://blog.reneorban.com/2012/01/joining-collections-in-linq-contains-vs.html  
