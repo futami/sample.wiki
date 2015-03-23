@@ -2,8 +2,8 @@
 Controllerで複数のcheckboxの状態を個々のチェック状態のBooleanではなく、チェックされているものだけの配列を引数で受け取りたい  
 http://blog.nal-6295.biz/archives/3313  
 
-フォームの複数回答可などのcheckboxはnameを同じにして、Controller側でstring[] sushiなど配列として名前解決された状態で受け取るのが便利
-** View **
+フォームの複数回答可などのcheckboxはnameを同じにして、Controller側でstring[] sushiなど配列として名前解決された状態で受け取るのが便利  
+**View**
 ```html
 @model Dictionary<string,string>
 @using (Html.BeginForm("Result","Home"))
