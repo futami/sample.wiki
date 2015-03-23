@@ -90,6 +90,7 @@ Running tests over 1000000 iterations
 - Contains: 9375407718 ticks ; 2829994 ms
 - Join: 2011186 ticks ; 607 ms
 - Intersect: 583214 ticks ; 176 ms
+
 **ForEach**
 ```vb
 For Each i In firstList
