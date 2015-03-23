@@ -84,6 +84,37 @@ var results = from w in words
 #### .Net Joining collections, For Each VS Contains VS Join VS Intersect | Rene's .Net Blog  
 http://blog.reneorban.com/2012/01/joining-collections-in-linq-contains-vs.html  
 
+処理時間比較  
+Running tests over 1000000 iterations
+- ForEach Loop: 18955230054 ticks ; 5721692 ms
+- Contains: 9375407718 ticks ; 2829994 ms
+- Join: 2011186 ticks ; 607 ms
+- Intersect: 583214 ticks ; 176 ms
+**ForEach**
+```vb
+For Each i In firstList
+    For Each i2 In secondList
+        If i = i2 Then
+            forEach.Add(i)
+        End If
+    Next
+Next
+```
+**Contains**
+```vb
+containsResult = firstList.Where(Function(x) secondList.Contains(x)).ToList
+```
+**Join**
+```vb
+joinResults = (From f In firstList
+                       Join s In secondList On f Equals s
+                       Select f).ToList
+```
+**Intersect**
+```vb
+inserctResult = firstList.Intersect(secondList).ToList
+```
+
 #### Linq入門記-09 (クエリキーワード, クエリ構文, 結合, join, 内部結合, inner join, equals, cross join)  
 http://devlights.hatenablog.com/entry/20091218/p1  
 
