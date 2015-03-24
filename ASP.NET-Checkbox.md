@@ -1,3 +1,4 @@
+### Checkboxでリストを受け取る
 
 #### Controllerで複数のcheckboxの状態を個々のチェック状態のBooleanではなく、チェックされているものだけの配列を引数で受け取りたい  
 http://blog.nal-6295.biz/archives/3313  
