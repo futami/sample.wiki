@@ -1,7 +1,8 @@
-## Checkboxでリストを受け取る
-
 ### まとめ
 
+ASP.NETのビューヘルパーを使うと、Controller側での処理が煩雑  
+checkされた項目のリストが欲しいだけなら通常のhtmlで書いた方が楽  
+valueは数値なら、Contoroller側でintで受け取ることも可能  
 
 #### Controllerで複数のcheckboxの状態を個々のチェック状態のBooleanではなく、チェックされているものだけの配列を引数で受け取りたい  
 http://blog.nal-6295.biz/archives/3313  
