@@ -24,8 +24,8 @@ C#の文法では、入力パラメータが無い場合は空カッコ「()」�
 
     @Html.DisplayFor(_ => item.FirstName)
 
-> ラムダ式 (C# プログラミング ガイド)
-> https://msdn.microsoft.com/ja-jp/library/bb397687.aspx
+> ラムダ式 (C# プログラミング ガイド)  
+> https://msdn.microsoft.com/ja-jp/library/bb397687.aspx  
 
-> c# - Is there a better way to express a parameterless lambda than () =>? - Stack Overflow
-> http://stackoverflow.com/questions/424775/is-there-a-better-way-to-express-a-parameterless-lambda-than
+> c# - Is there a better way to express a parameterless lambda than () =>? - Stack Overflow  
+> http://stackoverflow.com/questions/424775/is-there-a-better-way-to-express-a-parameterless-lambda-than  
