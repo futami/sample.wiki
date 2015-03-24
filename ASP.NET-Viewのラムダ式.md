@@ -3,7 +3,7 @@
 引数がExpression型に指定されているため、ラムダ式しか入れられない。  
     @Html.DisplayFor(Expression<...>)
 
-そのため下記のような、意味がわかりづらいコードができる。
+そのため下記のような、意味がわかりづらいコードができる。  
     @Html.DisplayFor(model => item.FirstName)
 
 > I want to understand the lambda expression in @Html.DisplayFor(modelItem => myModel.FirstName)  
