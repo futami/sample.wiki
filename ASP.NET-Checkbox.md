@@ -40,11 +40,9 @@ public ActionResult Result(string[] sushi)
 http://blogs.yahoo.co.jp/dk521123/30276314.html  
 
 ```csharp
-var 【結果】 = 【対象のリスト】.Where(x => new[] {【IN句の条件リスト】}.Contains(【対象の項目】));
-
-// 以下のように、分けても書ける（この方が分かりやすいかも）
-// var 【IN句の条件リスト（変数）】 = new[] {【IN句の条件リスト】};
-// var 【結果】 = 【対象のリスト】.Where(x => 【IN句の条件リスト（変数）】.Contains(【対象の項目】));
+var result = sourceList.Where(x => new[] {validList}.Contains(【対象の項目】));
+// var list = new[] {validList};
+// var result = sourceList.Where(x => list.Contains(【対象の項目】));
 ```
 
 #### c# - Linq query using list or array of ids - Stack Overflow  
