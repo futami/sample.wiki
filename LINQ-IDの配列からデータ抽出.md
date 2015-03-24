@@ -81,7 +81,29 @@ inserctResult = firstList.Intersect(secondList).ToList
 #### Linq入門記-09 (クエリキーワード, クエリ構文, 結合, join, 内部結合, inner join, equals, cross join)  
 http://devlights.hatenablog.com/entry/20091218/p1  
 
+```csharp
+from x in ListA
+join y in ListB on x.Id equals y.Id
+```
+
 #### 【C#/LINQ】Joinメソッドを使って内部結合を行う | ザワプロ！  
 http://zawapro.com/?p=1368  
 
+```csharp
+var query =
+    persons.Join(jobs, p => p.JobId, j => j.Id, (p, j) => new {
+        PersonId = p.Id,
+        Name = p.Name,
+        Age = p.Age,
+        JobName = j.Name
+});
+```
 
+**クエリ式**
+
+```csharp
+var query =
+    from p in persons
+    join j in jobs on p.JobId equals j.Id
+    select new{ PersonId=p.Id, Name=p.Name, Age = p.Age, JobName = j.Name };
+```
