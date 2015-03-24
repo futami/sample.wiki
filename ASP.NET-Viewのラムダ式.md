@@ -14,7 +14,7 @@
 このラムダ式を展開すると
 
     delegate(model) { return item.FirstName; }
-となり、この「model」は不要。
+となり、実際にはこの「model」は不要。
 
 C#の文法では、入力パラメータが無い場合は空カッコ「()」を使うらしい。
 
