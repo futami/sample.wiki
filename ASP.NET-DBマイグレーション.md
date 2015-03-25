@@ -8,9 +8,9 @@ Code Firstでスキャフォールディング後に、フィールドを変更�
 パッケージマネージャコンソールを開く  
 「ツール」-「NuGetパッケージマネージャ」-「パッケージマネージャコンソール」  
 コンテキスト名も指定する。  
-
-    PM> Enable-Migrations -ContextTypeName app_name.Models.context_name -EnableAutomaticMigrations -Force
-
+```
+PM> Enable-Migrations -ContextTypeName app_name.Models.context_name -EnableAutomaticMigrations -Force
+```
 Migrastionsフォルダと、Configuration.csファイルが作られるので、Configuration.csファイルの中身を確認する。  
 AutomaticMigrationsEnabled がTrueになっていることと、ContextKeyが指定されていることを確認する。
 ```csharp
