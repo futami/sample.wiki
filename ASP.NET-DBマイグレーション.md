@@ -13,7 +13,7 @@ PM> Enable-Migrations -ContextTypeName app_name.Models.context_name -EnableAutom
 ```
 Migrastionsフォルダと、Configuration.csファイルが作られるので、Configuration.csファイルの中身を確認する。  
 AutomaticMigrationsEnabled がTrueになっていることと、ContextKeyが指定されていることを確認する。
-```csharp
+```
 public Configuration()
 {
     AutomaticMigrationsEnabled = true;
@@ -25,13 +25,13 @@ public Configuration()
 
  add-migrationを実行する
 適当な識別名を付けてadd-migrationを実行する
-
-    PM> add-migration 001
-
+```
+PM> add-migration 001
+```
 または
-
-    PM> add-migration 001 -Force
-
+```
+PM> add-migration 001 -Force
+```
 1. データベースに反映する  
 
     PM> update-database
