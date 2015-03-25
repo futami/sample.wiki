@@ -1,9 +1,10 @@
-### ASP.NET MVCのスキャフォールディング後に、フィールドを変更したときの修正方法
+### データベースマイグレーション手順
+Code Firstでスキャフォールディング後に、フィールドを変更したときの修正方法  
 
-* Migrastionsフォルダを削除する  
+1. Migrastionsフォルダを削除する  
 以前に実行していた場合など残っているときがあるので削除する。  
 
-* Enable-Migrations を実行する  
+1. Enable-Migrations を実行する  
 パッケージマネージャコンソールを開く  
 「ツール」-「NuGetパッケージマネージャ」-「パッケージマネージャコンソール」  
 コンテキスト名も指定する。  
@@ -20,9 +21,9 @@ public Configuration()
 }
 ```
 
-* 一旦ビルドする  
+1. 一旦ビルドする  
 
-* add-migrationを実行する
+ add-migrationを実行する
 適当な識別名を付けてadd-migrationを実行する
 
     PM> add-migration 001
@@ -31,7 +32,7 @@ public Configuration()
 
     PM> add-migration 001 -Force
 
-* データベースに反映する  
+1. データベースに反映する  
 
     PM> update-database
 
