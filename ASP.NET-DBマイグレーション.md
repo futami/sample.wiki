@@ -23,7 +23,8 @@ public Configuration()
 
 #### 一旦ビルドする  
 
- add-migrationを実行する
+#### add-migrationを実行する
+
 適当な識別名を付けてadd-migrationを実行する
 ```
 PM> add-migration 001
