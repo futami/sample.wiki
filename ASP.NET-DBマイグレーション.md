@@ -35,17 +35,36 @@ PM> add-migration 001 -Force
 ```
 
 Migrationフォルダ内に「{timestamp}_001.cs」ファイルが出来る。  
+コラム追加などの変更であれば、とくに変更する必要はない。  
+DB変更が必要な場合は、ファイル内のUp/Down関数を編集する。  
 
 
 #### データベースに反映する  
 
     PM> update-database
 
+データベースマイグレーション | densan-labs.net  
+http://densan-labs.net/tech/codefirst/migration.html
 
-ASP.NET MVC5実践ﾌﾟﾛｸﾞﾗﾐﾝｸﾞ - 山田祥寛 - Google ブックス
+> Add-Migrationコマンドの発行に成功すると、Migrationsディレクトリ化に、作成日時 + _InitialModels.cs というファイルが生成される  
+> マイグレーションクラスには、UpとDownという二つの関数が存在します。   
+> Upにはこれから変更したいDBへの変更を書きます。Downは反対に、変更を取り消したい場合に利用します。  
+
+ASP.NET MVC5実践ﾌﾟﾛｸﾞﾗﾐﾝｸﾞ - 山田祥寛 - Google ブックス  
 https://books.google.co.jp/books?id=SAlTBgAAQBAJ&lpg=PA203&ots=l2VWEvAkog&dq=ASP.NET%20DB%20migration%20column%E5%90%8D%E5%A4%89%E6%9B%B4&hl=ja&pg=PA202#v=onepage&q&f=false
 
-特集：ASP.NET 4.5新機能概説（3）：ASP.NET MVCの新機能 (3/6) - ＠IT
+> マイグレーションファイルで利用できるメソッド例
+> AddColumn/DropColumn コラム追加／削除
+> AddPrimary/DropPrimary 主キー追加／削除
+> AlterColumn 列属性変更
+> CreateIndex/DropIndex インデックス作成／削除
+> CreateTable/DropTable テーブル作成／削除
+> MoveTable テーブル移動
+> RenameColumn コラム名変更
+> RenameTable テーブル名変更
+> Sql SQL命令発行
+
+特集：ASP.NET 4.5新機能概説（3）：ASP.NET MVCの新機能 (3/6) - ＠IT  
 http://www.atmarkit.co.jp/ait/articles/1304/23/news056_3.html
 
 Entity Framework 5の大きな機能の1つに、データベース・マイグレーションがある。この機能を使うと、コード・ファーストなデータベース・スキーマの移行を容易に行えるようになる。
