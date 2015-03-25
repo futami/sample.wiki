@@ -53,16 +53,16 @@ http://densan-labs.net/tech/codefirst/migration.html
 ASP.NET MVC5実践ﾌﾟﾛｸﾞﾗﾐﾝｸﾞ - 山田祥寛 - Google ブックス  
 https://books.google.co.jp/books?id=SAlTBgAAQBAJ&lpg=PA203&ots=l2VWEvAkog&dq=ASP.NET%20DB%20migration%20column%E5%90%8D%E5%A4%89%E6%9B%B4&hl=ja&pg=PA202#v=onepage&q&f=false
 
-> マイグレーションファイルで利用できるメソッド例
-> AddColumn/DropColumn コラム追加／削除
-> AddPrimary/DropPrimary 主キー追加／削除
-> AlterColumn 列属性変更
-> CreateIndex/DropIndex インデックス作成／削除
-> CreateTable/DropTable テーブル作成／削除
-> MoveTable テーブル移動
-> RenameColumn コラム名変更
-> RenameTable テーブル名変更
-> Sql SQL命令発行
+> マイグレーションファイルで利用できるメソッド例  
+> AddColumn/DropColumn コラム追加／削除  
+> AddPrimary/DropPrimary 主キー追加／削除  
+> AlterColumn 列属性変更  
+> CreateIndex/DropIndex インデックス作成／削除  
+> CreateTable/DropTable テーブル作成／削除  
+> MoveTable テーブル移動  
+> RenameColumn コラム名変更  
+> RenameTable テーブル名変更  
+> Sql SQL命令発行  
 
 特集：ASP.NET 4.5新機能概説（3）：ASP.NET MVCの新機能 (3/6) - ＠IT  
 http://www.atmarkit.co.jp/ait/articles/1304/23/news056_3.html
