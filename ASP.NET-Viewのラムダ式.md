@@ -11,10 +11,9 @@
 > I want to understand the lambda expression in @Html.DisplayFor(modelItem => myModel.FirstName)  
 > http://115.28.181.12/en/questions/2d4e0eb941fac8983a2bc05039ee2528b1ed7a7d129a40f9375cff351df55f4f/  
 
-このラムダ式を展開すると
-
-    delegate(model) { return item.FirstName; }
-となり、実際にはこの「model」は不要。
+「DisplayFor」自体はmodelを元に適切なフォーマットで出力するメソッド。  
+そのためラムダ式の左項には、必ずそのViewのModelが入る。  
+Modelを右項で使わない場合は、上記のような表現になる。  
 
 C#の文法では、入力パラメータが無い場合は空カッコ「()」を使うらしい。
 
@@ -29,3 +28,5 @@ C#の文法では、入力パラメータが無い場合は空カッコ「()」�
 
 > c# - Is there a better way to express a parameterless lambda than () =>? - Stack Overflow  
 > http://stackoverflow.com/questions/424775/is-there-a-better-way-to-express-a-parameterless-lambda-than  
+
+Modelと関係なく、さらに各フィールドにも無関係な場合は、そもそもDisplayFor()を使う必要は無い。  
