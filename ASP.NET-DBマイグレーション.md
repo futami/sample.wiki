@@ -33,6 +33,10 @@ PM> add-migration 001
 ```
 PM> add-migration 001 -Force
 ```
+
+Migrationフォルダ内に「{timestamp}_001.cs」ファイルが出来る。  
+
+
 #### データベースに反映する  
 
     PM> update-database
