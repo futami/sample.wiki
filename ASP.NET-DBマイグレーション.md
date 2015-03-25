@@ -1,5 +1,44 @@
 ### ASP.NET MVCのスキャフォールディング後に、フィールドを変更したときの修正方法
 
+* Migrastionsフォルダを削除する  
+以前に実行していた場合など残っているときがあるので削除する。  
+
+* Enable-Migrations を実行する  
+パッケージマネージャコンソールを開く  
+「ツール」-「NuGetパッケージマネージャ」-「パッケージマネージャコンソール」  
+コンテキスト名も指定する。  
+
+    PM> Enable-Migrations -ContextTypeName app_name.Models.context_name -EnableAutomaticMigrations -Force
+
+Migrastionsフォルダと、Configuration.csファイルが作られるので、Configuration.csファイルの中身を確認する。  
+AutomaticMigrationsEnabled がTrueになっていることと、ContextKeyが指定されていることを確認する。
+```csharp
+public Configuration()
+{
+    AutomaticMigrationsEnabled = true;
+    ContextKey = "app_name.Models.context_name";
+}
+```
+
+* 一旦ビルドする  
+
+* add-migrationを実行する
+適当な識別名を付けてadd-migrationを実行する
+
+    PM> add-migration 001
+
+または
+
+    PM> add-migration 001 -Force
+
+* データベースに反映する  
+
+    PM> update-database
+
+
+ASP.NET MVC5実践ﾌﾟﾛｸﾞﾗﾐﾝｸﾞ - 山田祥寛 - Google ブックス
+https://books.google.co.jp/books?id=SAlTBgAAQBAJ&lpg=PA203&ots=l2VWEvAkog&dq=ASP.NET%20DB%20migration%20column%E5%90%8D%E5%A4%89%E6%9B%B4&hl=ja&pg=PA202#v=onepage&q&f=false
+
 特集：ASP.NET 4.5新機能概説（3）：ASP.NET MVCの新機能 (3/6) - ＠IT
 http://www.atmarkit.co.jp/ait/articles/1304/23/news056_3.html
 
