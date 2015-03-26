@@ -89,7 +89,7 @@ join y in ListB on x.Id equals y.Id
 #### 【C#/LINQ】Joinメソッドを使って内部結合を行う | ザワプロ！  
 http://zawapro.com/?p=1368  
 
-**ラムダ式、メソッド構文**
+**メソッド構文、ラムダ式**
 
 ```csharp
 var query =
@@ -101,7 +101,7 @@ var query =
 });
 ```
 
-**クエリ式**
+**クエリ構文**
 
 ```csharp
 var query =
