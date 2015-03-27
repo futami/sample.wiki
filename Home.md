@@ -1,12 +1,19 @@
 #### ToDo
 
-カテゴリページに選択用チェックボックス、選択決定ボタン、追加  
-データ一覧ページ作成  
-測定条件を5桁数値化  
-1000　電圧  2 LV 5 NV 8 HV 4 N/A  
-10000 温度  2 LT 5 NT 8 HT 4 N/A  
-111 測定項目  
-
+単位が違うときでもItem名が同じだと列挙される。Item名に単位を入れた方がいいのか？
+測定セットを選択するとき、何レーン測定されているかわからない
+測定セットを選択するとき、合否判定がわからない
+各条件（NTNV）の測定日表示
+Item毎に表示要否、表示フォーマット、チャート表示方式、ソート順をテーブルとして持った方が良い
+postをgetに変更
+Condition列に日時表示
+サイドバーにアンカーリンク
+チャート表示
+Measurements DB→Pack DBに
+名前候補 Operation/Sequence/act/Action/Process/Thread/reel/work/
+play/set/game/routine/series/drive/Pack
+Measurementsは、測定項目DBに
+測定セットにTag/Lotを追加
 
 #### Page
 
