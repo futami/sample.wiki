@@ -24,6 +24,8 @@ Records/PagedIndex ページング処理された一覧表示
 
 Measurements/SerialIndex3 シリアル番号毎に測定結果をカテゴリ毎に一覧  
 
-Category/{category}/{serialnumber} カテゴリ毎の測定結果一覧  
+Category/{action}/{category}/{serialnumber} カテゴリ毎の測定結果一覧  
+Category/Matrix カテゴリのMatrix表示  
+
 
 
